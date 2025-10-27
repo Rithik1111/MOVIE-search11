@@ -1,0 +1,105 @@
+/* Basic styles for the whole page */
+body {
+  background-color: #0d1117; /* Dark background */
+  color: #c9d1d9; /* Light grey text */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Main container for the app */
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+h1 {
+  color: #ffffff;
+  font-size: 2.5rem;
+}
+
+/* The search bar and button */
+.search-box {
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+}
+
+input[type="text"] {
+  flex-grow: 1; /* Makes the input field take most of the space */
+  padding: 12px 15px;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  background-color: #010409;
+  color: #c9d1d9;
+  font-size: 1rem;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #1f6feb; /* Blue border on focus */
+  box-shadow: 0 0 0 3px rgba(31, 111, 235, 0.3);
+}
+
+button {
+  padding: 12px 20px;
+  background-color: #238636; /* Green button */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #2ea043; /* Lighter green on hover */
+}
+
+/* The container for movie results */
+#movieContainer {
+  margin-top: 20px;
+}
+
+.placeholder-text {
+  color: #8b949e; /* Grey color for placeholder */
+  font-size: 1.1rem;
+}
+
+/* Styles for the movie card once it's found */
+.movie {
+  background-color: #161b22; /* Slightly lighter dark background */
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #30363d;
+  text-align: left; /* Align text to the left inside the card */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center the content */
+  gap: 15px;
+}
+
+.movie img {
+  max-width: 250px;
+  border-radius: 8px;
+}
+
+.movie h2 {
+  margin: 0;
+  color: #ffffff;
+}
+
+.movie p {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+.movie .error {
+  color: #f85149; /* Red color for errors */
+  font-weight: 600;
+}
